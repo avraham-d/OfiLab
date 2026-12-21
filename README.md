@@ -1,3 +1,8 @@
+> [!NOTE]
+> **מהדורת הקהילה v1 (נובמבר 2026).** מאגר זה הוא מהדורת הקהילה הראשונה של ofiLab, תחת [רישיון הקהילה של ofiLab 1.0](LICENSE). המאגר נשאר כפי שהוא ואינו מתעדכן עוד. האתר הפעיל ב־[ofilab.avrahamd.ovh](https://ofilab.avrahamd.ovh/) ממשיך להתפתח באופן פרטי וכולל רכיבים נוספים שאינם במאגר זה.
+>
+> **Community Edition v1 (November 2026).** This repository is the first community edition of ofiLab, under the [ofiLab Community License 1.0](LICENSE). It is frozen and no longer updated. The live site at [ofilab.avrahamd.ovh](https://ofilab.avrahamd.ovh/) continues to develop privately and includes additional components that are not in this repository.
+
 <div align="center">
 
 # ofiLab
