@@ -57,7 +57,7 @@ ofiLab הוא אתר שאלוני אישיות לפי מודל חמשת הגור
 
 ```bash
 git clone https://github.com/avraham-d/OfiLab.git
-cd ofilab
+cd OfiLab
 php -S 127.0.0.1:8765
 # http://127.0.0.1:8765/index.php
 ```
@@ -191,7 +191,7 @@ ofiLab ניתן **לשימוש חופשי לטובת אנשים, ולא למטר
 - ההיגדים המקוריים באנגלית (IPIP), שהם נחלת הכלל.
 - רכיבי צד שלישי, שנשארים ברישיונות שלהם ([THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)).
 
-לבקשת אישור לשימוש אחר, כולל שימוש מסחרי: [פתחו issue](https://github.com/avraham-d/OfiLab/issues).
+לבקשת אישור לשימוש אחר, כולל שימוש מסחרי: [טופס יצירת הקשר ב־avrahamd.ovh](https://avrahamd.ovh/).
 
 ---
 
@@ -222,6 +222,6 @@ No accounts, no database, and answers never reach the server.
   - **No income of any kind** from the site or any version of it.
   - **Required:** a visible credit line with a link, the same license and published source for modified versions, and your own name and logo.
   - **Not allowed:** employment decisions (hiring, screening, promotion), and training commercial AI models.
-  - The original English IPIP items are public domain. Other uses need written permission; open an issue to ask.
+  - The original English IPIP items are public domain. Other uses need written permission; ask through the contact form at [avrahamd.ovh](https://avrahamd.ovh/).
 
 </div>
